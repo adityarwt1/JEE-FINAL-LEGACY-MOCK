@@ -1,0 +1,56 @@
+JEE Main 2026 January session — topic coverage
+
+Short answer
+
+The January 2026 session has 10 shifts (21, 22, 23, 24 and 28 January, morning
+and evening). Attempting all 10 covers 279 distinct subject/chapter/topic
+labels in ExamGOAL's question metadata:
+
+- Physics: 100 labels
+- Chemistry: 85 labels
+- Mathematics: 94 labels
+- Total: 279 labels
+
+For comparison, the earlier audit found 467 distinct in-syllabus labels across
+the 117 Mock Tests listed by ExamGOAL. The January 2026 papers contain 279/467
+(59.7%) of those observed labels; 188 labels in that wider historical set do
+not appear in these January shifts. This is coverage of ExamGOAL-tagged topics,
+not a percentage of every concept in the official syllabus and not a prediction
+of what will appear in a future exam.
+
+The ten papers have 750 question records total (75 per shift). ExamGOAL marked
+none out of syllabus; all had subject, chapter, and topic metadata.
+
+Per-shift distinct topic labels
+
+1. JEE Main 2026 (Online) 21st January Morning Shift — 70
+2. JEE Main 2026 (Online) 21st January Evening Shift — 67
+3. JEE Main 2026 (Online) 22nd January Morning Shift — 69
+4. JEE Main 2026 (Online) 22nd January Evening Shift — 69
+5. JEE Main 2026 (Online) 23rd January Morning Shift — 64
+6. JEE Main 2026 (Online) 23rd January Evening Shift — 70
+7. JEE Main 2026 (Online) 24th January Morning Shift — 70
+8. JEE Main 2026 (Online) 24th January Evening Shift — 73
+9. JEE Main 2026 (Online) 28th January Morning Shift — 72
+10. JEE Main 2026 (Online) 28th January Evening Shift — 72
+
+These are labels present within each paper; they overlap between shifts, so
+adding the per-paper counts does not give the total unique coverage. The union
+across all 10 is 279.
+
+Image check
+
+253 question records contained CDN images, representing 456 normalized image
+assets after duplicate optimized/source URLs were collapsed. All 456 loaded
+successfully. Question-topic counts above come from the site's explicit
+metadata tags; an image loading successfully does not independently verify
+that tag or establish syllabus coverage.
+
+How to use this result
+
+Doing only January gives strong coverage of the topics that appeared in those
+10 shifts, but it does not cover the whole historical mock-topic pool. If
+using only these papers, supplement the unseen 188 labels from a current
+official syllabus checklist and chapterwise practice. Do not equate taking all
+10 papers with mastering 279 topics: review wrong, skipped, and guessed
+questions and retry them later.

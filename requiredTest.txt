@@ -1,0 +1,75 @@
+ExamGOAL JEE Main mock shortlist — topic coverage
+
+Recommendation
+
+Complete these 30 shifts for the broadest topic coverage among a practical
+shortlist. They were selected from the 117 tests shown in ExamGOAL's Mock Tests
+tab (2020–2026) using a greedy set-cover ranking: each next paper adds the most
+previously unseen in-syllabus subject/chapter/topic labels. More recent papers
+were preferred to break ties.
+
+The 30 shifts cover 428 of the 467 distinct in-syllabus topic labels in the
+site's metadata (91.6%). The first 20 cover 402/467 (86.1%). The 39 labels not
+covered by the top 30 require targeted chapter/topic practice; taking more full
+papers is not guaranteed to fill those exact gaps.
+
+1. JEE Main 2024 (Online) 8th April Morning Shift
+2. JEE Main 2024 (Online) 1st February Evening Shift
+3. JEE Main 2024 (Online) 31st January Evening Shift
+4. JEE Main 2026 (Online) 24th January Morning Shift
+5. JEE Main 2024 (Online) 1st February Morning Shift
+6. JEE Main 2024 (Online) 9th April Morning Shift
+7. JEE Main 2025 (Online) 29th January Evening Shift
+8. JEE Main 2024 (Online) 27th January Morning Shift
+9. JEE Main 2025 (Online) 23rd January Evening Shift
+10. JEE Main 2026 (Online) 21st January Evening Shift
+11. JEE Main 2026 (Online) 23rd January Evening Shift
+12. JEE Main 2023 (Online) 29th January Evening Shift
+13. JEE Main 2024 (Online) 5th April Morning Shift
+14. JEE Main 2024 (Online) 6th April Evening Shift
+15. JEE Main 2022 (Online) 27th June Morning Shift
+16. JEE Main 2021 (Online) 26th August Evening Shift
+17. JEE Main 2026 (Online) 5th April Evening Shift
+18. JEE Main 2024 (Online) 5th April Evening Shift
+19. JEE Main 2024 (Online) 29th January Morning Shift
+20. JEE Main 2022 (Online) 29th July Morning Shift
+21. JEE Main 2026 (Online) 8th April Evening Shift
+22. JEE Main 2026 (Online) 4th April Evening Shift
+23. JEE Main 2025 (Online) 7th April Morning Shift
+24. JEE Main 2023 (Online) 11th April Morning Shift
+25. JEE Main 2023 (Online) 25th January Morning Shift
+26. JEE Main 2022 (Online) 25th July Evening Shift
+27. JEE Main 2026 (Online) 5th April Morning Shift
+28. JEE Main 2026 (Online) 4th April Morning Shift
+29. JEE Main 2026 (Online) 2nd April Evening Shift
+30. JEE Main 2025 (Online) 3rd April Evening Shift
+
+How to interpret this
+
+- The 467 labels are the distinct in-syllabus subject/chapter/topic tags present
+  in the 117 ExamGOAL mock tests, not a proof that all official JEE Main
+  concepts or every question type are covered.
+- ExamGOAL marked 1,149 of 9,885 question records out of syllabus; those were
+  excluded from the in-syllabus coverage target. The remaining 8,736 records
+  had topic labels.
+- Metadata records were checked across all 75 questions per shift. CDN-hosted
+  question images were included in the question-data inspection. I also
+  visually inspected the image gallery for the recommended shifts across its
+  25 sheets, including chemistry structures/reaction schemes and physics
+  circuits, graphs, and diagrams. This is a visual cross-check, not a claim
+  that every image among all 117 shifts was individually interpreted.
+- A greedy full-cover run needed 59 papers to cover all 467 observed labels.
+  This is a sufficient set found by a heuristic, not a proven mathematical
+  minimum, and it still cannot guarantee mastery or future-paper coverage.
+- For the 39 topics not reached by these 30 papers, use ExamGOAL's chapter/
+  topic filters or a syllabus checklist and practice those topics directly.
+
+January 2026-only coverage benchmark
+
+- The 10 January shifts (21, 22, 23, 24 and 28 January; both shifts each day)
+  contain 279 distinct metadata topic labels: Physics 100, Chemistry 85,
+  Mathematics 94. That is 279/467 (59.7%) of the distinct labels observed
+  across the full 117-test mock set. This is not a guarantee of official
+  syllabus coverage or mastery.
+- Full per-shift counts, the paper list, and caveats are in
+  januaryAttemptAnalysis.txt.

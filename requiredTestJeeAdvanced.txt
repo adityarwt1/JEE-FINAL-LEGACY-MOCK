@@ -1,0 +1,78 @@
+ExamGOAL JEE Advanced mock shortlist — topic coverage
+
+Recommendation
+
+ExamGOAL's Mock Tests tab lists 28 JEE Advanced papers (Paper I and II for
+each year from 2013 through 2026). To cover every distinct subject/chapter/topic
+coverage label found in those papers' metadata, all 28 are required: every
+paper has at least one label that appears in no other paper in this set. A
+chapter-level fallback is used for the two questions whose topic field is
+missing.
+
+The order below is a greedy set-cover order. Each paper adds the most labels
+not yet covered at that point; newer papers break ties. "New labels" is
+incremental, so it decreases as you work down the list.
+
+Core 20: 318 of 331 labels (96.1%)
+
+1. JEE Advanced 2013 Paper 1 Offline — 59 new labels
+2. JEE Advanced 2014 Paper 2 Offline — 42
+3. JEE Advanced 2014 Paper 1 Offline — 35
+4. JEE Advanced 2020 Paper 2 Offline — 26
+5. JEE Advanced 2019 Paper 1 Offline — 24
+6. JEE Advanced 2015 Paper 2 Offline — 19
+7. JEE Advanced 2024 Paper 2 Online — 17
+8. JEE Advanced 2024 Paper 1 Online — 15
+9. JEE Advanced 2017 Paper 1 Offline — 11
+10. JEE Advanced 2026 Paper 2 Online — 10
+11. JEE Advanced 2025 Paper 2 Online — 10
+12. JEE Advanced 2022 Paper 1 Online — 8
+13. JEE Advanced 2021 Paper 2 Online — 7
+14. JEE Advanced 2020 Paper 1 Offline — 7
+15. JEE Advanced 2016 Paper 2 Offline — 6
+16. JEE Advanced 2022 Paper 2 Online — 5
+17. JEE Advanced 2018 Paper 1 Offline — 5
+18. JEE Advanced 2019 Paper 2 Offline — 4
+19. JEE Advanced 2017 Paper 2 Offline — 4
+20. JEE Advanced 2015 Paper 1 Offline — 4
+
+To reach all 331 labels, add these eight:
+
+21. JEE Advanced 2025 Paper 1 Online — 3 new labels
+22. JEE Advanced 2023 Paper 1 Online — 2
+23. JEE Advanced 2018 Paper 2 Offline — 2
+24. JEE Advanced 2016 Paper 1 Offline — 2
+25. JEE Advanced 2026 Paper 1 Online — 1
+26. JEE Advanced 2023 Paper 2 Online — 1
+27. JEE Advanced 2021 Paper 1 Online — 1
+28. JEE Advanced 2013 Paper 2 Offline — 1
+
+Coverage and limitations
+
+- The 28 papers contain 1,524 question records and 331 distinct in-syllabus
+  subject/chapter/topic labels in ExamGOAL metadata: Physics 88, Chemistry 121,
+  Mathematics 122. The API marked 0 questions out of syllabus. All records had
+  subject and chapter values; two records had no topic value and were counted
+  at chapter level only (Physics: practical physics; Mathematics: properties
+  of triangle).
+- After the first 15 papers, 296/331 labels are covered (89.4%). After 20,
+  318/331 (96.1%); after 25, 328/331 (99.1%); all 28 cover 331/331.
+- If stopping after 20, the 13 remaining metadata labels are:
+  Physics: AC generator and transformer; Ohm's law; moving-coil galvanometer.
+  Chemistry: aldehyde/ketone tests; lanthanoids and actinoids; salt hydrolysis;
+  types of redox reactions; mole concept.
+  Mathematics: common tangent to ellipse; hyperbola position-of-point/chord;
+  existence of limits; area of triangle; modulus function in quadratic
+  inequalities.
+- The set-cover minimum is exact only for these 331 labels: because each of
+  the 28 papers has an exclusive label, no subset can cover all labels.
+  It does not prove coverage of every official JEE Advanced concept or mastery.
+- The API's out-of-syllabus flag was not independently verified against the
+  official syllabus for a specific exam year. In particular, check older
+  2013–2020 questions against the current official syllabus before counting
+  them as current-syllabus study.
+- CDN images were included: 634 question records contained images, with 1,295
+  distinct image assets after removing duplicate source/optimized URL variants.
+  The images were visually reviewed across 22 gallery sheets; all 1,295 loaded.
+  The gallery included mechanics/electricity/optics diagrams, graphs, organic
+  structures and reaction schemes, and mathematical plots/geometry.
